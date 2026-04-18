@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "profile": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+      "name": "bishir",
+      "username": "bishir",
+      "mail": "bishirbishi1@gmail.com",
+      "password": "ABcd@@11",
+      "password-confirm": "ABcd@@11",
+      "remember": true,
+      "id": "XN0WljsuasY"
+    },
+    {
+      "name": "fayas",
+      "username": "fayas",
+      "mail": "fayas1@gmail.com",
+      "password": "ABcd@@11",
+      "profile": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+      "remember": true,
+      "createdAt": 1776440204734,
+      "id": "lWEQtOGjcWs"
+    },
+    {
+      "name": "junaid",
+      "username": "junaid",
+      "mail": "junaid@gmail.in",
+      "password": "ABcd@@11",
+      "profile": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+      "remember": false,
+      "createdAt": 1776440448345,
+      "id": "ELKWzKbNJ7Y"
+    },
+    {
+      "name": "nishad",
+      "username": "nishad",
+      "mail": "nishaf@gmail.com",
+      "password": "ABcd@@11",
+      "profile": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+      "remember": false,
+      "createdAt": 1776485662692,
+      "id": "iIGfZdz1rcc"
+    },
+    {
+      "name": "diljith",
+      "username": "diljith",
+      "mail": "diljith@gmail.com",
+      "password": "ABcd@@11",
+      "profile": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+      "remember": true,
+      "createdAt": 1776485754447,
+      "id": "8rz5mmKplNs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
